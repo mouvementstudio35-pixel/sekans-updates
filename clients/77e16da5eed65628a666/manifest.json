@@ -1,9 +1,9 @@
 {
- "version": "20261120.1552",
- "date": "2026-11-20T15:53:11.225Z",
- "notes": "Nouvelle version de Sekans : nouvelle interface avec l'Agent Sekans, nouveau moteur de montage, montage en ligne et prompteur studio. Relancez Sekans Studio après l'installation.",
- "file": "20261120.1552.maj",
- "sha256": "ca34fda82785eb7f90666049e48cbd860cff342ba07ea9d22b7c89aefa4e8f3f",
- "size": 78077221,
- "signature": "mnLAnuhi+u0Myrg+MOpp7Fb753Ef/O4gedK6Lldv87D3Xq1t7JQ501yFpTLSW1jKg5FzrK3m9Agrsro7XZasAA=="
+ "version": "20261128.1751",
+ "date": "2026-11-28T17:52:21.251Z",
+ "notes": "Correctif : démarrage plus fiable après une mise à jour.",
+ "file": "20261128.1751.maj",
+ "sha256": "1143c574af67c84e048f14756885460831ee1682d09a277b6f20af2872e0dc83",
+ "size": 85475527,
+ "signature": "nu+ffhreJ9+k+4nmBXJyz33y2+3LoDKA6eUFsuH4ZUVj4PvYLojRwo/KJqFKHiOe7Qw+jeD9f+ctu03bUIDaAQ=="
 }
