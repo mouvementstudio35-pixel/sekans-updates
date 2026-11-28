@@ -1,7 +1,7 @@
 {
  "format": 1,
  "client": "77e16da5eed65628a666",
- "date": "2026-11-28T17:52:21.251Z",
+ "date": "2026-11-28T17:55:03.123Z",
  "entrees": [
   {
    "version": "20261128.1751",
@@ -11,7 +11,19 @@
    "sha256": "1143c574af67c84e048f14756885460831ee1682d09a277b6f20af2872e0dc83",
    "size": 85475527,
    "signature": "nu+ffhreJ9+k+4nmBXJyz33y2+3LoDKA6eUFsuH4ZUVj4PvYLojRwo/KJqFKHiOe7Qw+jeD9f+ctu03bUIDaAQ=="
+  },
+  {
+   "version": "20261128.1755",
+   "date": "2026-11-28T17:55:03.123Z",
+   "notes": "Nouveaux styles : Alavanture, Les Hauts de Kerano, YTB finary.",
+   "file": "20261128.1755.maj",
+   "sha256": "955690242f21c8cca88f523f841e87638229038db51fb24b1680daea3e8bde33",
+   "size": 61855611,
+   "signature": "NyQP8E7mn3Fnl+8reJMvR9TWElYyzPp6/Ke5lrDVE05aLXz1191Q1aUozz9wLm5i+dgPmit9Se1v5EpbbXxcBQ==",
+   "stylesSeuls": true,
+   "enchainer": true,
+   "apres": "20261128.1751"
   }
  ],
- "signature": "xfaPkKd4thH86M4bUG0kbkp3nYuPLT2B6E0J87Nq2cfWat9Wz0Y9zWY4Dp5nHSl+yjHOjfzt3NW3ig5YxeaKDw=="
+ "signature": "lcV0FWsk9WDEpu6hDbFVn2VwOehlg4W74K/N/gE/GWdv3Oe3qkqwb2iw245E28ZM0XJ/1DF9FZphlSWPHYFXBQ=="
 }
