@@ -1,9 +1,9 @@
 {
- "version": "20261128.1739",
- "date": "2026-11-28T17:39:48.511Z",
- "notes": "Correctif : démarrage plus fiable après une mise à jour.",
- "file": "20261128.1739.maj",
- "sha256": "f154693bf078e0adb2ad45b51957cd2ddc785c115e91fd8d2bef42617814c253",
- "size": 85475521,
- "signature": "UF9sURtNFKoWU6H79/LmxCy7hN4zEnPfPaHQCQ7GVJjiXiPwsxfiMp+XCDkw1zl9W79fFaTU7cRrGc1SJsydBA=="
+ "version": "20261129.0033",
+ "date": "2026-11-29T00:35:45.313Z",
+ "notes": "Recherche rapide (⌘K) et préparation de la nouvelle version de Sekans Studio.",
+ "file": "20261129.0033.maj",
+ "sha256": "31bb410fafdefc79cc5bf62e8ba57cfbcd15683bb07e17d485768770dd9f44c4",
+ "size": 81710163,
+ "signature": "bp5o/WOM8GUMy1cwsVggfZzugE1oshUq/0z/Qtk/zyzkHNmpxQxvpuaS3AKailg7XsY8ohk0f8CJUClNZyYwDQ=="
 }
