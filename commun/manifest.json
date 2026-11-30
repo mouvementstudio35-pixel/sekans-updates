@@ -1,9 +1,9 @@
 {
- "version": "20261129.0033",
- "date": "2026-11-29T00:35:45.313Z",
- "notes": "Recherche rapide (⌘K) et préparation de la nouvelle version de Sekans Studio.",
- "file": "20261129.0033.maj",
- "sha256": "31bb410fafdefc79cc5bf62e8ba57cfbcd15683bb07e17d485768770dd9f44c4",
- "size": 81710163,
- "signature": "bp5o/WOM8GUMy1cwsVggfZzugE1oshUq/0z/Qtk/zyzkHNmpxQxvpuaS3AKailg7XsY8ohk0f8CJUClNZyYwDQ=="
+ "version": "20261130.1854",
+ "date": "2026-11-30T18:55:42.709Z",
+ "notes": "Corrections du montage : une vidéo n'est plus arrêtée à la livraison quand seuls quelques petits mots manquent à la transcription.",
+ "file": "20261130.1854.maj",
+ "sha256": "921d6ec0bea1608789e335e17fabe332579c9a215f0432b3876a4076291e29d8",
+ "size": 82142363,
+ "signature": "q3iD/1A5H7R2+FL4WWBh0VHvPLc8JBPPoZ+e0xDskyWQQEI2axh88LNDDlW2vhz0qWLbYhJ4m/b9Sp/TXHlEDA=="
 }
