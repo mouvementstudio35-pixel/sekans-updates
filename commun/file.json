@@ -1,17 +1,17 @@
 {
  "format": 1,
  "client": "commun",
- "date": "2026-12-04T00:08:11.259Z",
+ "date": "2026-12-04T23:19:10.517Z",
  "entrees": [
   {
-   "version": "20261204.0006",
-   "date": "2026-12-04T00:08:11.259Z",
-   "notes": "Nouveau : les effets, transitions et modèles d'After Effects et de Premiere dans vos montages, des montages Copycat plus fidèles à l'idée de la vidéo de référence, et un monteur plus fiable.",
-   "file": "20261204.0006.maj",
-   "sha256": "17755e0d9259e70833e2a832452f8e83d8f81aa9b60ab2d00e0ff719ebb5bb09",
-   "size": 91905424,
-   "signature": "CEjHK/tMhcAiz2+POUh40Fkn7qvvjat7V8WjwlFDP+/scX0kqDTFfy+vmcDUbfpFhrHtMdDnSqk5CsDPbA3tAA=="
+   "version": "20261204.2317",
+   "date": "2026-12-04T23:19:10.517Z",
+   "notes": "Vos rushs HDR d'iPhone ne ressortent plus pâles, Sekans Studio utilise moins de mémoire et de place sur votre disque, et sur Windows la fenêtre de l'application est désormais signée.",
+   "file": "20261204.2317.maj",
+   "sha256": "db60b533879418fcd4cc467d954f8dadb6c1f5333fe31e1a8049ab4640f0f1ed",
+   "size": 92405278,
+   "signature": "D3RQFUndK7CPz1dDcyuDN8EzOCK1U8zAy5u62EwQv0LKZTix8kJiJLejfeTHOYy32SQ70+yAf7EzCletYhcwCA=="
   }
  ],
- "signature": "k+B9vowrMKbBAnzaMdBqnCOe8qrujsPPZ8BVjSVm2Rg561epfV/oVyY6pbaUK589YPdJSWqOOytnwQKsvipQCg=="
+ "signature": "I+V2ulpQb2Wg6ONupNdtu172zJppCRSTHOahpXq6HhIwFcTzKauIRb6nD0vl3pPdJ4FMifcZC8UjZMLZo3n6Ag=="
 }
