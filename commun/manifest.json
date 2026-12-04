@@ -1,9 +1,9 @@
 {
- "version": "20261201.1717",
- "date": "2026-12-01T17:18:30.813Z",
- "notes": "Vos montages ne s'arrêtent plus à cause du contrôle de la parole. Si Claude atteint sa limite pendant un montage, celui-ci se met en pause et reprend tout seul.",
- "file": "20261201.1717.maj",
- "sha256": "72f69d3037a30b8a8445ae4c3315205b97eefb266b2a859d1cb6d02374a03690",
- "size": 90951098,
- "signature": "URqlhuKVxYkDZpThbTd0eSsTPKPzo/lM1vTlybyNj//u4VQ/hv0aEdgFKIHaxIa287Y8rZAYCxJPsuq3gcMvDg=="
+ "version": "20261204.0006",
+ "date": "2026-12-04T00:08:11.259Z",
+ "notes": "Nouveau : les effets, transitions et modèles d'After Effects et de Premiere dans vos montages, des montages Copycat plus fidèles à l'idée de la vidéo de référence, et un monteur plus fiable.",
+ "file": "20261204.0006.maj",
+ "sha256": "17755e0d9259e70833e2a832452f8e83d8f81aa9b60ab2d00e0ff719ebb5bb09",
+ "size": 91905424,
+ "signature": "CEjHK/tMhcAiz2+POUh40Fkn7qvvjat7V8WjwlFDP+/scX0kqDTFfy+vmcDUbfpFhrHtMdDnSqk5CsDPbA3tAA=="
 }
