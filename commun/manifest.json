@@ -1,9 +1,9 @@
 {
- "version": "20261204.2317",
- "date": "2026-12-04T23:19:10.517Z",
- "notes": "Vos rushs HDR d'iPhone ne ressortent plus pâles, Sekans Studio utilise moins de mémoire et de place sur votre disque, et sur Windows la fenêtre de l'application est désormais signée.",
- "file": "20261204.2317.maj",
- "sha256": "db60b533879418fcd4cc467d954f8dadb6c1f5333fe31e1a8049ab4640f0f1ed",
- "size": 92405278,
- "signature": "D3RQFUndK7CPz1dDcyuDN8EzOCK1U8zAy5u62EwQv0LKZTix8kJiJLejfeTHOYy32SQ70+yAf7EzCletYhcwCA=="
+ "version": "20261208.1331",
+ "date": "2026-12-08T13:32:41.016Z",
+ "notes": "Copycat est plus fiable, la transcription démarre dans tous les cas, Sekans Studio vérifie ses outils à chaque lancement, et l'application elle-même est mise à jour au prochain redémarrage.",
+ "file": "20261208.1331.maj",
+ "sha256": "b73f7690fbe741423b93b0e063e5d4c0349af77ee8e2885c65dc1795b20ddf77",
+ "size": 92432806,
+ "signature": "8v2IJ6cE4FzQ/YV/MEzjvEnTtYGs4ND5PfaAvLE3B5LI4v070Ld80E65BMm/3EBLQNClWeFCCu1x7sIgldjmCA=="
 }
