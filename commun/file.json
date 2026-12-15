@@ -1,17 +1,17 @@
 {
  "format": 1,
  "client": "commun",
- "date": "2026-12-08T13:32:41.016Z",
+ "date": "2026-12-15T20:06:34.706Z",
  "entrees": [
   {
-   "version": "20261208.1331",
-   "date": "2026-12-08T13:32:41.016Z",
-   "notes": "Copycat est plus fiable, la transcription démarre dans tous les cas, Sekans Studio vérifie ses outils à chaque lancement, et l'application elle-même est mise à jour au prochain redémarrage.",
-   "file": "20261208.1331.maj",
-   "sha256": "b73f7690fbe741423b93b0e063e5d4c0349af77ee8e2885c65dc1795b20ddf77",
-   "size": 92432806,
-   "signature": "8v2IJ6cE4FzQ/YV/MEzjvEnTtYGs4ND5PfaAvLE3B5LI4v070Ld80E65BMm/3EBLQNClWeFCCu1x7sIgldjmCA=="
+   "version": "20261215.2004",
+   "date": "2026-12-15T20:06:34.706Z",
+   "notes": "Nouveautés : les Doublures arrivent dans vos montages, un premier lancement guidé avec un guide pour chaque onglet, le @ pour citer un élément dans l'Agent et la Veille, et 6 nouveaux styles Sekans. Sur Windows, l'installation ne demande plus les droits administrateur.",
+   "file": "20261215.2004.maj",
+   "sha256": "0442b75e24a5d52739465451bf8791ebf2fdf275170cdd80e602e3ff13a56c78",
+   "size": 70415680,
+   "signature": "kbwsDifzxQTY/bSj0QCTcV+8cPK53LQJmTWRBeC36H6A7Psk91c9SnijLxlYBU9VWLZrEEcVgc6viaeJ+09rAQ=="
   }
  ],
- "signature": "vH2M9nozufdxqBZS2cEp+2SUlDCg9W81Kb1qEL5s+dlvYCNbSvioz0TA55p43YbxtDmiDdNicLTGdQKnK3LNAQ=="
+ "signature": "YNrZDj43KrwdGVtLWO2UjPaEz76blaCIOzqMwscZUmv2OKbxpLauCP+S8TTU6TvJw3l91AfkS4mefXTyto/KAw=="
 }
