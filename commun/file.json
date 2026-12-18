@@ -1,17 +1,17 @@
 {
  "format": 1,
  "client": "commun",
- "date": "2026-12-15T20:06:34.706Z",
+ "date": "2026-12-18T23:37:52.504Z",
  "entrees": [
   {
-   "version": "20261215.2004",
-   "date": "2026-12-15T20:06:34.706Z",
-   "notes": "Nouveautés : les Doublures arrivent dans vos montages, un premier lancement guidé avec un guide pour chaque onglet, le @ pour citer un élément dans l'Agent et la Veille, et 6 nouveaux styles Sekans. Sur Windows, l'installation ne demande plus les droits administrateur.",
-   "file": "20261215.2004.maj",
-   "sha256": "0442b75e24a5d52739465451bf8791ebf2fdf275170cdd80e602e3ff13a56c78",
-   "size": 70415680,
-   "signature": "kbwsDifzxQTY/bSj0QCTcV+8cPK53LQJmTWRBeC36H6A7Psk91c9SnijLxlYBU9VWLZrEEcVgc6viaeJ+09rAQ=="
+   "version": "20261218.2336",
+   "date": "2026-12-18T23:37:52.504Z",
+   "notes": "Nouveautés : vos animations et motions sont rendues par le moteur Sekans, plus vite et sans Chrome, maintenant aussi sur Windows. Montages plus fiables (contrôle de la parole, rushs mal datés) et moins gourmands en mémoire. Sur Windows : dossiers de vidéos sur un autre disque, annulation et conversion des vidéos HDR corrigées.",
+   "file": "20261218.2336.maj",
+   "sha256": "7105bf34c013aa9769d44d3d84821d0efed304e7f4a936e8ed4e0b165b82c874",
+   "size": 76845846,
+   "signature": "mLl1cbukLaB4hGzT59rsqhNCG58F3lLw6H/Y9Gwn/PqgskT36pcz9AkzMCQbWmJQ7pC/BBeZ4O+oQHcexwL4Bw=="
   }
  ],
- "signature": "YNrZDj43KrwdGVtLWO2UjPaEz76blaCIOzqMwscZUmv2OKbxpLauCP+S8TTU6TvJw3l91AfkS4mefXTyto/KAw=="
+ "signature": "0p5QvDWUoDKuidIHis2sF1r74lqVgVBNVxfKsfV4J1FLTdkqdMJZSJFBZ4bUNyriQgWWbbQCkMRRdN35D4prCA=="
 }
